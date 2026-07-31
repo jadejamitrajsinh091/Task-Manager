@@ -16,7 +16,7 @@ body {
 .card {
     border: 1px solid #ddd;
     border-radius: 8px;
-    background: #fff;
+    background: white;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
@@ -37,7 +37,7 @@ body {
 
 .task-description {
     font-size: 16px;
-    color: #333;
+    color: gray;
 }
 
 .card-button {
